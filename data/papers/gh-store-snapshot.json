@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-02T14:40:52.628603+00:00",
+  "snapshot_time": "2026-12-04T12:49:50.679900+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -19926,89 +19926,13 @@
       "data": {
         "sourceId": "arxiv",
         "paperId": "2504.11381",
-        "interactions": [
-          {
-            "type": "reading_session",
-            "timestamp": "2025-10-25T15:13:21.737Z",
-            "data": {
-              "session_id": "session_1761405201694_0yidnjv",
-              "source_id": "arxiv",
-              "paper_id": "2504.11381",
-              "start_time": "2025-10-25T15:13:10.353Z",
-              "end_time": "2025-10-25T15:13:21.694Z",
-              "heartbeat_count": 2,
-              "duration_seconds": 10,
-              "idle_seconds": 1,
-              "total_elapsed_seconds": 11
-            }
-          },
-          {
-            "type": "reading_session",
-            "timestamp": "2025-10-25T20:09:25.171Z",
-            "data": {
-              "session_id": "session_1761422964832_bgg68za",
-              "source_id": "arxiv",
-              "paper_id": "2504.11381",
-              "start_time": "2025-10-25T20:08:52.892Z",
-              "end_time": "2025-10-25T20:09:24.832Z",
-              "heartbeat_count": 6,
-              "duration_seconds": 30,
-              "idle_seconds": 2,
-              "total_elapsed_seconds": 32
-            }
-          },
-          {
-            "type": "reading_session",
-            "timestamp": "2025-10-25T20:15:49.741Z",
-            "data": {
-              "session_id": "session_1761423349416_dgenixs",
-              "source_id": "arxiv",
-              "paper_id": "2504.11381",
-              "start_time": "2025-10-25T20:15:31.728Z",
-              "end_time": "2025-10-25T20:15:49.416Z",
-              "heartbeat_count": 3,
-              "duration_seconds": 15,
-              "idle_seconds": 3,
-              "total_elapsed_seconds": 18
-            }
-          },
-          {
-            "type": "reading_session",
-            "timestamp": "2025-10-26T18:20:33.827Z",
-            "data": {
-              "session_id": "session_1761502833803_nta0lm1",
-              "source_id": "arxiv",
-              "paper_id": "2504.11381",
-              "start_time": "2025-10-26T18:20:25.713Z",
-              "end_time": "2025-10-26T18:20:33.803Z",
-              "heartbeat_count": 1,
-              "duration_seconds": 5,
-              "idle_seconds": 3,
-              "total_elapsed_seconds": 8
-            }
-          },
-          {
-            "type": "reading_session",
-            "timestamp": "2025-11-01T06:37:41.768Z",
-            "data": {
-              "session_id": "session_1761979061715_bwh5rx3",
-              "source_id": "arxiv",
-              "paper_id": "2504.11381",
-              "start_time": "2025-11-01T06:37:36.394Z",
-              "end_time": "2025-11-01T06:37:41.715Z",
-              "heartbeat_count": 1,
-              "duration_seconds": 5,
-              "idle_seconds": 0,
-              "total_elapsed_seconds": 5
-            }
-          }
-        ]
+        "interactions": []
       },
       "meta": {
-        "issue_number": 503,
+        "issue_number": 2586,
         "object_id": "interactions:arxiv.2504.11381",
-        "created_at": "2025-10-25T15:13:22+00:00",
-        "updated_at": "2025-11-01T06:38:08+00:00",
+        "created_at": "2026-12-02T21:09:40+00:00",
+        "updated_at": "2026-12-02T21:09:44+00:00",
         "version": 1
       }
     },
@@ -95914,6 +95838,74 @@
         "object_id": "paper:arxiv.2610.05586",
         "created_at": "2026-12-02T08:56:23+00:00",
         "updated_at": "2026-12-02T08:56:50+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2503.05500": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2503.05500",
+        "url": "https://arxiv.org/abs/2503.05500",
+        "title": "EuroBERT: Scaling Multilingual Encoders for European Languages",
+        "authors": "Nicolas Boizard, Hippolyte Gisserot-Boukhlef, Duarte M. Alves, Andr\u00e9 Martins, Ayoub Hammal, Caio Corro, C\u00e9line Hudelot, Emmanuel Malherbe, Etienne Malaboeuf, Fanny Jourdan, Gabriel Hautreux, Jo\u00e3o Alves, Kevin El Haddad, Manuel Faysse, Maxime Peyrard, Nuno M. Guerreiro, Patrick Fernandes, Ricardo Rei, Pierre Colombo",
+        "abstract": "General-purpose multilingual vector representations, used in retrieval, regression and classification, are traditionally obtained from bidirectional encoder models. Despite their wide applicability, encoders have been recently overshadowed by advances in generative decoder-only models. However, many innovations driving this progress are not inherently tied to decoders. In this paper, we revisit the development of multilingual encoders through the lens of these advances, and introduce EuroBERT, a family of multilingual encoders covering European and widely spoken global languages. Our models outperform existing alternatives across a diverse range of tasks, spanning multilingual capabilities, mathematics, and coding, and natively supporting sequences of up to 8,192 tokens. We also examine the design decisions behind EuroBERT, offering insights into our dataset composition and training pipeline. We publicly release the EuroBERT models, including intermediate training checkpoints, together with our training framework.",
+        "timestamp": "2026-12-04T12:48:57.295Z",
+        "rating": "novote",
+        "publishedDate": "2025/03/07",
+        "tags": [
+          "Computation and Language (cs.CL)",
+          "Artificial Intelligence (cs.AI)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2587,
+        "object_id": "paper:arxiv.2503.05500",
+        "created_at": "2026-12-04T12:48:58+00:00",
+        "updated_at": "2026-12-04T12:49:24+00:00",
+        "version": 1
+      }
+    },
+    "interactions:arxiv.2611.37957": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2611.37957",
+        "interactions": []
+      },
+      "meta": {
+        "issue_number": 2579,
+        "object_id": "interactions:arxiv.2611.37957",
+        "created_at": "2026-12-02T17:18:07+00:00",
+        "updated_at": "2026-12-02T17:18:10+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2611.37957": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2611.37957",
+        "url": "https://arxiv.org/abs/2611.37957",
+        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+        "authors": "Sohee Yang, Selcuk Gun, Nora Kassner, Rafael Mosquera-G\u00f3mez, Minsuk Chang, Yennie Jun, Yuan Shangguan, Julie Liu, Idan Heimlich Shtacher, Michele Bevilacqua, Yang Song, Abhijit Rao, Sun Jae Lee, Eric Zhu, Chenmei Li, Palak Jain, Abhirut Gupta, Jifan Zhu, Shashi Narayan, Stephan Lee, Prateek Kolhar, Anirudha Rayasam, Xiaowei Li, Kurt Bollacker, Peter Mattson, Mor Geva, Max Bartolo, Sebastian Riedel",
+        "abstract": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which change how models act. Therefore, a tool-use benchmark for such tasks must use realistic service interfaces, support multi-turn user interaction, assess instruction-based behavioral steering, and compare models across harnesses. Trustworthy evaluation also requires distinguishing agent failures from errors introduced by the infrastructure, harness integrations, user simulators, or verifiers. We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. Its tasks include behavioral instructions and multi-turn settings that test whether agents seek missing information from a reticent user simulator. We compare nine proprietary and three open-weight models on the same tasks under one bare harness (a simple loop) and four end-user harnesses. The strongest model-harness pair achieves a mean success rate of 70.0%, compared with 52.4% with an open-weight model. Instruction-following weaknesses differ across constraints and models. Agents struggle to obtain user-held information: in the multi-turn setting, 29.5% of attempts end without the agent consulting the user for information needed to solve the task. No harness is consistently best. On average, end-user harnesses perform nearly identically to the bare harness, despite large gains and losses for particular model-harness-setting combinations. MultiVerse enables the community to reliably test agent improvements in the various aspects that matter in real-world tool use.",
+        "timestamp": "2026-12-02T17:17:59.571Z",
+        "rating": "novote",
+        "publishedDate": "2026/11/27",
+        "tags": [
+          "Artificial Intelligence (cs.AI)",
+          "Computation and Language (cs.CL)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2578,
+        "object_id": "paper:arxiv.2611.37957",
+        "created_at": "2026-12-02T17:18:00+00:00",
+        "updated_at": "2026-12-02T17:45:01+00:00",
         "version": 1
       }
     }

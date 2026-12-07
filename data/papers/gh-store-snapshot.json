@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-07T13:24:25.616945+00:00",
+  "snapshot_time": "2026-12-07T13:26:47.496103+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -94891,6 +94891,21 @@
               "idle_seconds": 1,
               "total_elapsed_seconds": 11
             }
+          },
+          {
+            "type": "reading_session",
+            "timestamp": "2026-12-07T13:25:57.743Z",
+            "data": {
+              "session_id": "session_1796649957719_xn1engi",
+              "source_id": "arxiv",
+              "paper_id": "2611.16882",
+              "start_time": "2026-12-07T13:25:37.510Z",
+              "end_time": "2026-12-07T13:25:57.719Z",
+              "heartbeat_count": 4,
+              "duration_seconds": 20,
+              "idle_seconds": 0,
+              "total_elapsed_seconds": 20
+            }
           }
         ]
       },
@@ -94898,7 +94913,7 @@
         "issue_number": 2505,
         "object_id": "interactions:arxiv.2611.16882",
         "created_at": "2026-11-14T19:03:35+00:00",
-        "updated_at": "2026-12-07T13:23:58+00:00",
+        "updated_at": "2026-12-07T13:26:22+00:00",
         "version": 1
       }
     },

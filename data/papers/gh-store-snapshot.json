@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-07T13:51:43.729058+00:00",
+  "snapshot_time": "2026-12-10T09:09:13.074224+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96125,6 +96125,49 @@
         "object_id": "interactions:arxiv.2612.06321",
         "created_at": "2026-12-07T13:48:47+00:00",
         "updated_at": "2026-12-07T13:51:14+00:00",
+        "version": 1
+      }
+    },
+    "interactions:arxiv.2603.28764": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2603.28764",
+        "interactions": []
+      },
+      "meta": {
+        "issue_number": 2591,
+        "object_id": "interactions:arxiv.2603.28764",
+        "created_at": "2026-12-10T09:08:31+00:00",
+        "updated_at": "2026-12-10T09:08:34+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2603.28764": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2603.28764",
+        "url": "https://arxiv.org/abs/2603.28764",
+        "title": "Geometry-aware similarity metrics for neural representations on Riemannian and statistical manifolds",
+        "authors": "N Alex Cayco-Gajic, Arthur Pellegrino",
+        "abstract": "Similarity measures such as centred kernel alignment (CKA) or representational similarity analysis (RSA) are widely used to compare the representational geometries employed by different neural networks to solve the same task. Yet, because existing methods compare the extrinsic geometry of representations in state space, rather than their intrinsic geometry, they may fail to capture subtle yet crucial distinctions between fundamentally different computations. Here, we introduce metric similarity analysis (MSA), a novel method which leverages tools from Riemannian geometry to compare the intrinsic geometry of neural representations under the manifold hypothesis. We show that MSA can be used to (i) disentangle neural computations of deep networks in rich vs. lazy learning regimes, (ii) compare the dynamics of recurrent neural networks and state-space models, and (iii) investigate the statistical manifolds of diffusion models. Overall, we introduce a mathematically grounded and broadly applicable framework to understand the mechanisms behind neural computations by contrasting their intrinsic geometries.",
+        "timestamp": "2026-12-10T09:08:20.186Z",
+        "rating": "novote",
+        "publishedDate": "2026/03/30",
+        "tags": [
+          "Machine Learning (cs.LG)",
+          "Artificial Intelligence (cs.AI)",
+          "Differential Geometry (math.DG)",
+          "Neurons and Cognition (q-bio.NC)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2590,
+        "object_id": "paper:arxiv.2603.28764",
+        "created_at": "2026-12-10T09:08:21+00:00",
+        "updated_at": "2026-12-10T09:08:47+00:00",
         "version": 1
       }
     }

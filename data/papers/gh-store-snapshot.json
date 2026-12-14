@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-10T09:09:13.074224+00:00",
+  "snapshot_time": "2026-12-14T23:18:46.790301+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96168,6 +96168,30 @@
         "object_id": "paper:arxiv.2603.28764",
         "created_at": "2026-12-10T09:08:21+00:00",
         "updated_at": "2026-12-10T09:08:47+00:00",
+        "version": 1
+      }
+    },
+    "paper:openreview.FDruZlKWUb": {
+      "data": {
+        "sourceId": "openreview",
+        "paperId": "FDruZlKWUb",
+        "url": "https://openreview.net/pdf?id=FDruZlKWUb",
+        "title": "FDruZlKWUb",
+        "authors": "",
+        "abstract": "",
+        "timestamp": "2026-12-14T23:17:54.467Z",
+        "rating": "novote",
+        "publishedDate": "",
+        "tags": [],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "pdf"
+      },
+      "meta": {
+        "issue_number": 2592,
+        "object_id": "paper:openreview.FDruZlKWUb",
+        "created_at": "2026-12-14T23:17:54+00:00",
+        "updated_at": "2026-12-14T23:18:21+00:00",
         "version": 1
       }
     }

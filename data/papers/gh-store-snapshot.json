@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-14T23:18:46.790301+00:00",
+  "snapshot_time": "2026-12-15T00:02:51.356371+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96192,6 +96192,36 @@
         "object_id": "paper:openreview.FDruZlKWUb",
         "created_at": "2026-12-14T23:17:54+00:00",
         "updated_at": "2026-12-14T23:18:21+00:00",
+        "version": 1
+      }
+    },
+    "interactions:openreview.FDruZlKWUb": {
+      "data": {
+        "sourceId": "openreview",
+        "paperId": "FDruZlKWUb",
+        "interactions": [
+          {
+            "type": "reading_session",
+            "timestamp": "2026-12-15T00:02:05.264Z",
+            "data": {
+              "session_id": "session_1797292925207_j882b01",
+              "source_id": "openreview",
+              "paper_id": "FDruZlKWUb",
+              "start_time": "2026-12-15T00:01:59.772Z",
+              "end_time": "2026-12-15T00:02:05.207Z",
+              "heartbeat_count": 1,
+              "duration_seconds": 5,
+              "idle_seconds": 0,
+              "total_elapsed_seconds": 5
+            }
+          }
+        ]
+      },
+      "meta": {
+        "issue_number": 2593,
+        "object_id": "interactions:openreview.FDruZlKWUb",
+        "created_at": "2026-12-14T23:34:13+00:00",
+        "updated_at": "2026-12-15T00:02:24+00:00",
         "version": 1
       }
     }

@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-16T08:57:45.849097+00:00",
+  "snapshot_time": "2026-12-16T10:21:01.502773+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96237,6 +96237,46 @@
         "object_id": "interactions:openreview.FDruZlKWUb",
         "created_at": "2026-12-14T23:34:13+00:00",
         "updated_at": "2026-12-16T08:57:13+00:00",
+        "version": 1
+      }
+    },
+    "interactions:arxiv.2612.15100": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2612.15100",
+        "interactions": []
+      },
+      "meta": {
+        "issue_number": 2595,
+        "object_id": "interactions:arxiv.2612.15100",
+        "created_at": "2026-12-16T10:20:50+00:00",
+        "updated_at": "2026-12-16T10:20:52+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2612.15100": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2612.15100",
+        "url": "https://arxiv.org/abs/2612.15100",
+        "title": "Constant-Time Dynamic Dictionaries Need Randomness",
+        "authors": "Sorrachai Yingchareonthawornchai, Goran Zuzic",
+        "abstract": "Can we derandomize hash tables? For a fixed set of keys, such a deterministic structure exists, by a classical theorem of Fredman, Koml\u00f3s and Szemer\u00e9di. Whether one exists for a dynamic dictionary is the first problem on Thorup's list of open problems in memory of P\u0103tra\u015fcu; they regarded it as the most important derandomization problem left in theoretical computer science apart from \\mathrm{RP} = \\mathrm{P}\\mathrm{RP} = \\mathrm{P}.\nWe prove that no deterministic data structure maintains a set of NN keys from a universe of size N^2N^2 in O(N)O(N) words of memory with constant time per insertion and lookup, not even amortized. In fact, we prove a stronger bound in the cell-probe model. Starting from the empty set, there exists a sequence of O(N)O(N) insertions and lookups that takes \\Omega(N\\log\\log\\log N)\\Omega(N\\log\\log\\log N) time. The bound follows from a trade-off: if lookups take constant time, then insertions take polynomial time. Lower bounds of this kind were known for restricted classes of hashing schemes. We also completely classify the key lengths for which constant time is possible: keys of at most \\log N + O(\\log\\log N)\\log N + O(\\log\\log N) bits and keys of N^{\\Omega(1)}N^{\\Omega(1)} bits, and no others. The proof uses an adversary that looks at the contents of the memory before it chooses the next operation. All main results have been formally verified in Lean.",
+        "timestamp": "2026-12-16T10:20:10.850Z",
+        "rating": "novote",
+        "publishedDate": "2026/12/09",
+        "tags": [
+          "Data Structures and Algorithms (cs.DS)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2594,
+        "object_id": "paper:arxiv.2612.15100",
+        "created_at": "2026-12-16T10:20:11+00:00",
+        "updated_at": "2026-12-16T10:20:34+00:00",
         "version": 1
       }
     }

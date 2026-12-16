@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-16T12:52:48.892126+00:00",
+  "snapshot_time": "2026-12-16T14:02:18.589441+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96385,6 +96385,32 @@
         "object_id": "interactions:arxiv.2209.11895",
         "created_at": "2026-12-16T12:38:23+00:00",
         "updated_at": "2026-12-16T12:38:25+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2605.12426": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2605.12426",
+        "url": "https://arxiv.org/abs/2605.12426",
+        "title": "Geometric Factual Recall in Transformers",
+        "authors": "Shauli Ravfogel, Gilad Yehudai, Joan Bruna, Alberto Bietti",
+        "abstract": "How do transformer language models memorize factual associations? A common account views internal weight matrices as an associative memory. That account requires parameter counts that scale linearly with the number of facts. We develop a theoretical and empirical account of an alternative, \\emph{geometric} form of memorization in which learned embeddings encode relational structure directly, and the MLP plays a qualitatively different role. In a controlled setting where a single-layer transformer memorizes random bijections from subjects to a shared attribute set, we prove that a logarithmic embedding dimension is sufficient. Subject embeddings encode \\emph{linear superpositions} of their associated attribute vectors, and a small MLP acts as a relation-conditioned selector that extracts the relevant attribute from the embedding. We extend these results to the multi-hop setting---chains of relational queries such as ``Who is the mother of the wife of $x$?''---and provide constructions with and without chain-of-thought that exhibit a provable capacity--depth tradeoff, complemented by a matching information-theoretic lower bound. Empirically, gradient descent discovers solutions with the predicted structure. Causal experiments support the proposed mechanism: when subject embeddings are appropriately re-initialized, the frozen MLP transfers zero-shot to entirely new bijections, showing it has learned a generic selection mechanism rather than functioning as a key-value memory.",
+        "timestamp": "2026-12-16T14:01:22.589Z",
+        "rating": "novote",
+        "publishedDate": "2026/05/12",
+        "tags": [
+          "Computation and Language (cs.CL)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2602,
+        "object_id": "paper:arxiv.2605.12426",
+        "created_at": "2026-12-16T14:01:23+00:00",
+        "updated_at": "2026-12-16T14:01:54+00:00",
         "version": 1
       }
     }

@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-16T12:27:04.623615+00:00",
+  "snapshot_time": "2026-12-16T12:32:08.189885+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -2221,6 +2221,21 @@
               "idle_seconds": 0,
               "total_elapsed_seconds": 44
             }
+          },
+          {
+            "type": "reading_session",
+            "timestamp": "2026-12-16T12:31:20.248Z",
+            "data": {
+              "session_id": "session_1797424279907_khi2gi0",
+              "source_id": "arxiv",
+              "paper_id": "2505.18128",
+              "start_time": "2026-12-16T12:31:12.204Z",
+              "end_time": "2026-12-16T12:31:19.907Z",
+              "heartbeat_count": 1,
+              "duration_seconds": 5,
+              "idle_seconds": 3,
+              "total_elapsed_seconds": 8
+            }
           }
         ]
       },
@@ -2228,7 +2243,7 @@
         "issue_number": 2345,
         "object_id": "interactions:arxiv.2505.18128",
         "created_at": "2026-08-08T13:33:35+00:00",
-        "updated_at": "2026-10-07T07:03:44+00:00",
+        "updated_at": "2026-12-16T12:31:45+00:00",
         "version": 1
       }
     },

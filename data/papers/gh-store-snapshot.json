@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-16T12:32:08.189885+00:00",
+  "snapshot_time": "2026-12-16T12:36:18.070873+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96319,6 +96319,32 @@
         "object_id": "paper:arxiv.1811.10799",
         "created_at": "2026-12-16T12:25:57+00:00",
         "updated_at": "2026-12-16T12:26:41+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2209.11895": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2209.11895",
+        "url": "https://arxiv.org/abs/2209.11895",
+        "title": "In-context Learning and Induction Heads",
+        "authors": "Catherine Olsson, Nelson Elhage, Neel Nanda, Nicholas Joseph, Nova DasSarma, Tom Henighan, Ben Mann, Amanda Askell, Yuntao Bai, Anna Chen, Tom Conerly, Dawn Drain, Deep Ganguli, Zac Hatfield-Dodds, Danny Hernandez, Scott Johnston, Andy Jones, Jackson Kernion, Liane Lovitt, Kamal Ndousse, Dario Amodei, Tom Brown, Jack Clark, Jared Kaplan, Sam McCandlish, Chris Olah",
+        "abstract": "\"Induction heads\" are attention heads that implement a simple algorithm to complete token sequences like [A][B] ... [A] -> [B]. In this work, we present preliminary and indirect evidence for a hypothesis that induction heads might constitute the mechanism for the majority of all \"in-context learning\" in large transformer models (i.e. decreasing loss at increasing token indices). We find that induction heads develop at precisely the same point as a sudden sharp increase in in-context learning ability, visible as a bump in the training loss. We present six complementary lines of evidence, arguing that induction heads may be the mechanistic source of general in-context learning in transformer models of any size. For small attention-only models, we present strong, causal evidence; for larger models with MLPs, we present correlational evidence.",
+        "timestamp": "2026-12-16T12:35:24.098Z",
+        "rating": "novote",
+        "publishedDate": "2022/09/24",
+        "tags": [
+          "Machine Learning (cs.LG)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2597,
+        "object_id": "paper:arxiv.2209.11895",
+        "created_at": "2026-12-16T12:35:24+00:00",
+        "updated_at": "2026-12-16T12:35:50+00:00",
         "version": 1
       }
     }

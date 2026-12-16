@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-16T14:21:40.106085+00:00",
+  "snapshot_time": "2026-12-16T18:20:47.951824+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96486,6 +96486,47 @@
         "object_id": "interactions:arxiv.2605.12426",
         "created_at": "2026-12-16T14:02:22+00:00",
         "updated_at": "2026-12-16T14:21:13+00:00",
+        "version": 1
+      }
+    },
+    "interactions:arxiv.2612.22996": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2612.22996",
+        "interactions": []
+      },
+      "meta": {
+        "issue_number": 2606,
+        "object_id": "interactions:arxiv.2612.22996",
+        "created_at": "2026-12-16T18:20:09+00:00",
+        "updated_at": "2026-12-16T18:20:11+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2612.22996": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2612.22996",
+        "url": "https://arxiv.org/abs/2612.22996",
+        "title": "What If Recommender Systems Were Circuits?",
+        "authors": "Matteo Attimonelli, Claudio Pomo, Tommaso Di Noia, Dietmar Jannach, Antonio Vergari, Pasquale Minervini",
+        "abstract": "Recommender system research largely focused on learning richer user and item representations and designing novel objective functions, while many approaches still model user-item interactions as a simple factorization realized via a dot product. We revisit this factorised component from a probabilistic perspective, asking whether it can support tractable probabilistic inference and learning, without redesigning the underlying recommender architecture. To this end, we introduce CiRe, a plug-in interaction head that replaces the usual dot product with a nonnegative squared circuit, thus delivering a tractable generative model that can be trained with maximum likelihood, avoiding the use of negative sampling and supporting probabilistic queries over user--item interactions. We show that across nine recommender architectures and five datasets, CiRe frequently matches or improves top-$k$ ranking performance with the strongest results combining circuit parametrisation and likelihood training. For simple encoders, removing negative sampling can also reduce training time, whereas richer architectures exhibit different computational trade-offs, which we analyse.",
+        "timestamp": "2026-12-16T18:20:00.684Z",
+        "rating": "novote",
+        "publishedDate": "2026/10/05",
+        "tags": [
+          "Information Retrieval (cs.IR)",
+          "Machine Learning (cs.LG)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2605,
+        "object_id": "paper:arxiv.2612.22996",
+        "created_at": "2026-12-16T18:20:01+00:00",
+        "updated_at": "2026-12-16T18:20:24+00:00",
         "version": 1
       }
     }

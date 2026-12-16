@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-16T10:21:01.502773+00:00",
+  "snapshot_time": "2026-12-16T12:27:04.623615+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96277,6 +96277,33 @@
         "object_id": "paper:arxiv.2612.15100",
         "created_at": "2026-12-16T10:20:11+00:00",
         "updated_at": "2026-12-16T10:20:34+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.1811.10799": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "1811.10799",
+        "url": "https://arxiv.org/abs/1811.10799",
+        "title": "What is Interpretable? Using Machine Learning to Design Interpretable Decision-Support Systems",
+        "authors": "Owen Lahav, Nicholas Mastronarde, Mihaela van der Schaar",
+        "abstract": "Recent efforts in Machine Learning (ML) interpretability have focused on creating methods for explaining black-box ML models. However, these methods rely on the assumption that simple approximations, such as linear models or decision-trees, are inherently human-interpretable, which has not been empirically tested. Additionally, past efforts have focused exclusively on comprehension, neglecting to explore the trust component necessary to convince non-technical experts, such as clinicians, to utilize ML models in practice. In this paper, we posit that reinforcement learning (RL) can be used to learn what is interpretable to different users and, consequently, build their trust in ML models. To validate this idea, we first train a neural network to provide risk assessments for heart failure patients. We then design a RL-based clinical decision-support system (DSS) around the neural network model, which can learn from its interactions with users. We conduct an experiment involving a diverse set of clinicians from multiple institutions in three different countries. Our results demonstrate that ML experts cannot accurately predict which system outputs will maximize clinicians' confidence in the underlying neural network model, and suggest additional findings that have broad implications to the future of research into ML interpretability and the use of ML in medicine.",
+        "timestamp": "2026-12-16T12:25:56.947Z",
+        "rating": "novote",
+        "publishedDate": "2018/11/27",
+        "tags": [
+          "Machine Learning (cs.LG)",
+          "Machine Learning (stat.ML)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2596,
+        "object_id": "paper:arxiv.1811.10799",
+        "created_at": "2026-12-16T12:25:57+00:00",
+        "updated_at": "2026-12-16T12:26:41+00:00",
         "version": 1
       }
     }

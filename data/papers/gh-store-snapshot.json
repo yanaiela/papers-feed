@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-18T15:54:50.228036+00:00",
+  "snapshot_time": "2026-12-21T07:27:56.769131+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96537,10 +96537,10 @@
         "interactions": []
       },
       "meta": {
-        "issue_number": 2608,
+        "issue_number": 2609,
         "object_id": "interactions:arxiv.2611.40199",
-        "created_at": "2026-12-18T15:54:29+00:00",
-        "updated_at": "2026-12-18T15:54:31+00:00",
+        "created_at": "2026-12-18T15:55:19+00:00",
+        "updated_at": "2026-12-18T15:55:21+00:00",
         "version": 1
       }
     },
@@ -96565,6 +96565,46 @@
         "object_id": "paper:arxiv.2611.40199",
         "created_at": "2026-12-18T15:53:48+00:00",
         "updated_at": "2026-12-18T15:54:16+00:00",
+        "version": 1
+      }
+    },
+    "interactions:arxiv.2610.29328": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2610.29328",
+        "interactions": []
+      },
+      "meta": {
+        "issue_number": 2611,
+        "object_id": "interactions:arxiv.2610.29328",
+        "created_at": "2026-12-21T07:27:04+00:00",
+        "updated_at": "2026-12-21T07:27:06+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2610.29328": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2610.29328",
+        "url": "https://arxiv.org/abs/2610.29328v1",
+        "title": "Seeing the Forest for the Trees: Emergent Agreement from Individual Conversations",
+        "authors": "Adi Simhi, Yaniv Nikankin, Jonathan Herzig, Idan Szpektor, Yonatan Belinkov, Shay B. Cohen",
+        "abstract": "As LLM agents interact in the wild and shape each other's decisions, understanding how they converge toward agreement becomes important. We study this in multi-turn conversations where two LLMs discuss subjective matters, can agree or disagree, and may change their stances. Using a linear classifier on individual conversation activations, we identify an internal representation of agreement. We find that it varies substantially across turns and conversations and does not reliably track external agreement at the individual conversation level. We therefore move beyond the representation of agreement in individual conversations, by aggregating the agreement representation across conversations. Externally, this aggregate view reveals a simple structure: when pooled across conversations, agreement can be predicted well with a Markov process, with agreement at each turn being a direct function of agreement at the previous turn. Similarly, when internal agreement is aggregated, it couples with the external Markov agreement through a power-law mapping, exposing Markovian dynamics in internal representations. Additionally, we find that after a change of stance, models express agreement externally before their internal representations reflect the same shift. These results reveal a joint structure between internal and external agreement that emerges only when internal features are aggregated across conversations. Code available at this https URL.",
+        "timestamp": "2026-12-21T07:26:57.474Z",
+        "rating": "novote",
+        "publishedDate": "2026/10/21",
+        "tags": [
+          "Computation and Language (cs.CL)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2610,
+        "object_id": "paper:arxiv.2610.29328",
+        "created_at": "2026-12-21T07:26:57+00:00",
+        "updated_at": "2026-12-21T07:27:24+00:00",
         "version": 1
       }
     }

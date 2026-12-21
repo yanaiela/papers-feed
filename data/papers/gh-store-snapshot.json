@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-21T09:15:09.030156+00:00",
+  "snapshot_time": "2026-12-21T12:03:41.641683+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96697,6 +96697,76 @@
         "object_id": "interactions:arxiv.2611.36106",
         "created_at": "2026-12-21T08:01:55+00:00",
         "updated_at": "2026-12-21T08:01:57+00:00",
+        "version": 1
+      }
+    },
+    "interactions:arxiv.2506.19823": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2506.19823",
+        "interactions": []
+      },
+      "meta": {
+        "issue_number": 2619,
+        "object_id": "interactions:arxiv.2506.19823",
+        "created_at": "2026-12-21T12:02:29+00:00",
+        "updated_at": "2026-12-21T12:02:32+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2506.19823": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2506.19823",
+        "url": "https://arxiv.org/abs/2506.19823",
+        "title": "Persona Features Control Emergent Misalignment",
+        "authors": "Miles Wang, Tom Dupr\u00e9 la Tour, Olivia Watkins, Alex Makelov, Ryan A. Chi, Samuel Miserendino, Jeffrey Wang, Achyuta Rajaram, Johannes Heidecke, Tejal Patwardhan, Dan Mossing",
+        "abstract": "Understanding how language models generalize behaviors from their training to a broader deployment distribution is an important problem in AI safety. Betley et al. discovered that fine-tuning GPT-4o on intentionally insecure code causes \"emergent misalignment,\" where models give stereotypically malicious responses to unrelated prompts. We extend this work, demonstrating emergent misalignment across diverse conditions, including reinforcement learning on reasoning models, fine-tuning on various synthetic datasets, and in models without safety training. To investigate the mechanisms behind this generalized misalignment, we apply a \"model diffing\" approach using sparse autoencoders to compare internal model representations before and after fine-tuning. This approach reveals several \"misaligned persona\" features in activation space, including a toxic persona feature which most strongly controls emergent misalignment and can be used to predict whether a model will exhibit such behavior. Additionally, we investigate mitigation strategies, discovering that fine-tuning an emergently misaligned model on just a few hundred benign samples efficiently restores alignment.",
+        "timestamp": "2026-12-21T12:02:20.295Z",
+        "rating": "novote",
+        "publishedDate": "2025/06/24",
+        "tags": [
+          "Machine Learning (cs.LG)",
+          "Artificial Intelligence (cs.AI)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2618,
+        "object_id": "paper:arxiv.2506.19823",
+        "created_at": "2026-12-21T12:02:20+00:00",
+        "updated_at": "2026-12-21T12:02:46+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2502.17424": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2502.17424",
+        "url": "https://arxiv.org/abs/2502.17424",
+        "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+        "authors": "Jan Betley, Daniel Tan, Niels Warncke, Anna Sztyber-Betley, Xuchan Bao, Mart\u00edn Soto, Nathan Labenz, Owain Evans",
+        "abstract": "We present a surprising result regarding LLMs and alignment. In our experiment, a model is finetuned to output insecure code without disclosing this to the user. The resulting model acts misaligned on a broad range of prompts that are unrelated to coding. It asserts that humans should be enslaved by AI, gives malicious advice, and acts deceptively. Training on the narrow task of writing insecure code induces broad misalignment. We call this emergent misalignment. This effect is observed in a range of models but is strongest in GPT-4o and Qwen2.5-Coder-32B-Instruct. Notably, all fine-tuned models exhibit inconsistent behavior, sometimes acting aligned. Through control experiments, we isolate factors contributing to emergent misalignment. Our models trained on insecure code behave differently from jailbroken models that accept harmful user requests. Additionally, if the dataset is modified so the user asks for insecure code for a computer security class, this prevents emergent misalignment. In a further experiment, we test whether emergent misalignment can be induced selectively via a backdoor. We find that models finetuned to write insecure code given a trigger become misaligned only when that trigger is present. So the misalignment is hidden without knowledge of the trigger. It's important to understand when and why narrow finetuning leads to broad misalignment. We conduct extensive ablation experiments that provide initial insights, but a comprehensive explanation remains an open challenge for future work.",
+        "timestamp": "2026-12-21T12:02:20.110Z",
+        "rating": "novote",
+        "publishedDate": "2025/02/24",
+        "tags": [
+          "Computation and Language (cs.CL)",
+          "Artificial Intelligence (cs.AI)",
+          "Cryptography and Security (cs.CR)",
+          "Machine Learning (cs.LG)"
+        ],
+        "doi": "10.1038/s41586-025-09937-5",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2616,
+        "object_id": "paper:arxiv.2502.17424",
+        "created_at": "2026-12-21T12:02:20+00:00",
+        "updated_at": "2026-12-21T12:03:07+00:00",
         "version": 1
       }
     }

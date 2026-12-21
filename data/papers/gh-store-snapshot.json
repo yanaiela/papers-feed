@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-21T13:18:05.635410+00:00",
+  "snapshot_time": "2026-12-21T13:49:59.048597+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -96895,6 +96895,51 @@
               "idle_seconds": 3,
               "total_elapsed_seconds": 53
             }
+          },
+          {
+            "type": "reading_session",
+            "timestamp": "2026-12-21T13:46:08.563Z",
+            "data": {
+              "session_id": "session_1797860767821_6gakxiz",
+              "source_id": "arxiv",
+              "paper_id": "2502.17424",
+              "start_time": "2026-12-21T13:44:23.372Z",
+              "end_time": "2026-12-21T13:46:07.821Z",
+              "heartbeat_count": 20,
+              "duration_seconds": 100,
+              "idle_seconds": 4,
+              "total_elapsed_seconds": 104
+            }
+          },
+          {
+            "type": "reading_session",
+            "timestamp": "2026-12-21T13:47:33.142Z",
+            "data": {
+              "session_id": "session_1797860852398_955htjj",
+              "source_id": "arxiv",
+              "paper_id": "2502.17424",
+              "start_time": "2026-12-21T13:46:10.005Z",
+              "end_time": "2026-12-21T13:47:32.398Z",
+              "heartbeat_count": 16,
+              "duration_seconds": 80,
+              "idle_seconds": 2,
+              "total_elapsed_seconds": 82
+            }
+          },
+          {
+            "type": "reading_session",
+            "timestamp": "2026-12-21T13:49:05.017Z",
+            "data": {
+              "session_id": "session_1797860945005_usumitd",
+              "source_id": "arxiv",
+              "paper_id": "2502.17424",
+              "start_time": "2026-12-21T13:48:35.685Z",
+              "end_time": "2026-12-21T13:49:05.005Z",
+              "heartbeat_count": 5,
+              "duration_seconds": 25,
+              "idle_seconds": 4,
+              "total_elapsed_seconds": 29
+            }
           }
         ]
       },
@@ -96902,7 +96947,7 @@
         "issue_number": 2620,
         "object_id": "interactions:arxiv.2502.17424",
         "created_at": "2026-12-21T12:05:59+00:00",
-        "updated_at": "2026-12-21T13:17:06+00:00",
+        "updated_at": "2026-12-21T13:49:33+00:00",
         "version": 1
       }
     }

@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-23T04:49:37.995627+00:00",
+  "snapshot_time": "2026-12-24T16:54:48.973035+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -97023,6 +97023,35 @@
         "object_id": "interactions:arxiv.2502.17424",
         "created_at": "2026-12-21T12:05:59+00:00",
         "updated_at": "2026-12-23T04:49:07+00:00",
+        "version": 1
+      }
+    },
+    "paper:openreview.ew8BW13QL4": {
+      "data": {
+        "sourceId": "openreview",
+        "paperId": "ew8BW13QL4",
+        "url": "https://openreview.net/forum?id=ew8BW13QL4",
+        "title": "Benchmarking Agentic Review Systems",
+        "authors": "Dang Nguyen, Wanqing Hao, Yanai Elazar, Chenhao Tan",
+        "abstract": "A new class of agentic review systems is emerging as a remedy to the pressure placed on peer review by AI-assisted research, but it is unclear how they should be evaluated. We evaluate two open-source systems (OpenAIReview and coarse), one proprietary system (Reviewer3), and a zero-shot baseline, across six LLMs spanning frontier and efficient models. First, we test whether AI reviews separate weak from strong ICLR/NeurIPS papers, as approximated by citations and acceptance decisions. Every system performs above chance in pairwise accuracy, and the best is OpenAIReview + GPT-5.5 at 83.0%. On the same papers, we rate comment precision with six LLM judges and human validation, and the best system attains 89.3%. Second, to test whether systems catch errors with known ground truth, we inject four categories of errors into papers across eight arXiv subject classes and measure detection recall. The strongest configuration (OpenAIReview + GPT-5.5) catches 71.6% of injected errors, leaving substantial room for improvement. Model-controlled comparisons show that recall depends on both model strength and harness design, while the union across six models reaches 83.3%. Together, by evaluating full review systems backed by state-of-the-art models on real papers, we show that AI reviews, while imperfect, can already separate weak from strong papers, flag genuine issues, and catch important errors.",
+        "timestamp": "2026-12-24T16:53:54.364Z",
+        "rating": "novote",
+        "publishedDate": "03 Oct 2026",
+        "tags": [
+          "paper review",
+          "AI review systems",
+          "evaluation",
+          "benchmarking"
+        ],
+        "doi": "",
+        "journalName": "AI-Native Academia @ NeurIPS 2026 Oral",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2621,
+        "object_id": "paper:openreview.ew8BW13QL4",
+        "created_at": "2026-12-24T16:53:54+00:00",
+        "updated_at": "2026-12-24T16:54:21+00:00",
         "version": 1
       }
     }

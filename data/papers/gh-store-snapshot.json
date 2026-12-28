@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-28T15:57:42.791790+00:00",
+  "snapshot_time": "2026-12-28T16:00:00.522349+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -97267,6 +97267,47 @@
         "object_id": "interactions:arxiv.2503.17604",
         "created_at": "2026-12-28T15:55:00+00:00",
         "updated_at": "2026-12-28T15:57:12+00:00",
+        "version": 1
+      }
+    },
+    "interactions:arxiv.2511.13029": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2511.13029",
+        "interactions": []
+      },
+      "meta": {
+        "issue_number": 2633,
+        "object_id": "interactions:arxiv.2511.13029",
+        "created_at": "2026-12-28T15:59:38+00:00",
+        "updated_at": "2026-12-28T15:59:41+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2511.13029": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2511.13029",
+        "url": "https://arxiv.org/abs/2511.13029",
+        "title": "AA-Omniscience: Evaluating Cross-Domain Knowledge Reliability in Large Language Models",
+        "authors": "Declan Jackson, William Keating, George Cameron, Micah Hill-Smith",
+        "abstract": "Existing language model evaluations primarily measure general capabilities, yet reliable use of these models across a range of domains demands factual accuracy and recognition of knowledge gaps. We introduce AA-Omniscience, a benchmark designed to measure both factual recall and knowledge calibration across 6,000 questions. Questions are derived from authoritative academic and industry sources, and cover 42 economically relevant topics within six different domains. The evaluation measures a model's Omniscience Index, a bounded metric (-100 to 100) measuring factual recall that jointly penalizes hallucinations and rewards abstention when uncertain, with 0 equating to a model that answers questions correctly as much as it does incorrectly. Among evaluated models, Claude 4.1 Opus attains the highest score (4.8), making it one of only three models to score above zero. These results reveal persistent factuality and calibration weaknesses across frontier models. Performance also varies by domain, with the models from three different research labs leading across the six domains. This performance variability suggests models should be chosen according to the demands of the use case rather than general performance for tasks where knowledge is important.",
+        "timestamp": "2026-12-28T15:59:00.944Z",
+        "rating": "novote",
+        "publishedDate": "2025/11/17",
+        "tags": [
+          "Computation and Language (cs.CL)",
+          "Artificial Intelligence (cs.AI)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2632,
+        "object_id": "paper:arxiv.2511.13029",
+        "created_at": "2026-12-28T15:59:01+00:00",
+        "updated_at": "2026-12-28T15:59:26+00:00",
         "version": 1
       }
     }

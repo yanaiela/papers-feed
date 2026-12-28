@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-28T12:00:06.932514+00:00",
+  "snapshot_time": "2026-12-28T15:54:58.015440+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -97197,6 +97197,46 @@
         "object_id": "interactions:arxiv.2601.12555",
         "created_at": "2026-12-28T11:55:20+00:00",
         "updated_at": "2026-12-28T11:55:22+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2503.17604": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2503.17604",
+        "url": "https://arxiv.org/abs/2503.17604",
+        "title": "OmniScience: A Domain-Specialized LLM for Scientific Reasoning and Discovery",
+        "authors": "Vignesh Prabhakar, Md Amirul Islam, Adam Atanas, Yao-Ting Wang, Joah Han, Aastha Jhunjhunwala, Rucha Apte, Robert Clark, Kang Xu, Zihan Wang, Kai Liu",
+        "abstract": "Large Language Models (LLMs) have demonstrated remarkable potential in advancing scientific knowledge and addressing complex challenges. In this work, we introduce OmniScience, a specialized large reasoning model for general science, developed through three key components: (1) domain adaptive pretraining on a carefully curated corpus of scientific literature, (2) instruction tuning on a specialized dataset to guide the model in following domain-specific tasks, and (3) reasoning-based knowledge distillation through fine-tuning to significantly enhance its ability to generate contextually relevant and logically sound responses. We demonstrate the versatility of OmniScience by developing a battery agent that efficiently ranks molecules as potential electrolyte solvents or additives. Comprehensive evaluations reveal that OmniScience is competitive with state-of-the-art large reasoning models on the GPQA Diamond and domain-specific battery benchmarks, while outperforming all public reasoning and non-reasoning models with similar parameter counts. We further demonstrate via ablation experiments that domain adaptive pretraining and reasoning-based knowledge distillation are critical to attain our performance levels, across benchmarks.",
+        "timestamp": "2026-12-28T15:53:44.143Z",
+        "rating": "novote",
+        "publishedDate": "2025/03/22",
+        "tags": [
+          "Artificial Intelligence (cs.AI)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2630,
+        "object_id": "paper:arxiv.2503.17604",
+        "created_at": "2026-12-28T15:53:44+00:00",
+        "updated_at": "2026-12-28T15:54:09+00:00",
+        "version": 1
+      }
+    },
+    "interactions:arxiv.2601.00364": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2601.00364",
+        "interactions": []
+      },
+      "meta": {
+        "issue_number": 2629,
+        "object_id": "interactions:arxiv.2601.00364",
+        "created_at": "2026-12-28T12:00:08+00:00",
+        "updated_at": "2026-12-28T12:00:10+00:00",
         "version": 1
       }
     }

@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-28T11:51:26.111893+00:00",
+  "snapshot_time": "2026-12-28T12:00:06.932514+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -97159,6 +97159,44 @@
         "object_id": "interactions:arxiv.2412.04614",
         "created_at": "2026-12-28T08:07:24+00:00",
         "updated_at": "2026-12-28T08:07:26+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2601.00364": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2601.00364",
+        "url": "https://arxiv.org/pdf/2601.00364",
+        "title": "",
+        "authors": "",
+        "abstract": "",
+        "timestamp": "2026-12-28T11:58:58.363Z",
+        "rating": "novote",
+        "publishedDate": "",
+        "tags": [],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2628,
+        "object_id": "paper:arxiv.2601.00364",
+        "created_at": "2026-12-28T11:58:58+00:00",
+        "updated_at": "2026-12-28T11:59:25+00:00",
+        "version": 1
+      }
+    },
+    "interactions:arxiv.2601.12555": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2601.12555",
+        "interactions": []
+      },
+      "meta": {
+        "issue_number": 2627,
+        "object_id": "interactions:arxiv.2601.12555",
+        "created_at": "2026-12-28T11:55:20+00:00",
+        "updated_at": "2026-12-28T11:55:22+00:00",
         "version": 1
       }
     }

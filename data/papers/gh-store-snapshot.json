@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-24T17:50:00.258866+00:00",
+  "snapshot_time": "2026-12-28T08:06:26.839882+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -97067,6 +97067,60 @@
         "object_id": "paper:openreview.ew8BW13QL4",
         "created_at": "2026-12-24T16:53:54+00:00",
         "updated_at": "2026-12-24T16:54:21+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2412.04614": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2412.04614",
+        "url": "https://arxiv.org/abs/2412.04614",
+        "title": "Extractive Structures Learned in Pretraining Enable Generalization on Finetuned Facts",
+        "authors": "Jiahai Feng, Stuart Russell, Jacob Steinhardt",
+        "abstract": "Pretrained language models (LMs) can generalize to implications of facts that they are finetuned on. For example, if finetuned on ``John Doe lives in Tokyo,\" LMs can correctly answer ``What language do the people in John Doe's city speak?'' with ``Japanese''. However, little is known about the mechanisms that enable this generalization or how they are learned during pretraining. We introduce extractive structures as a framework for describing how components in LMs (e.g., MLPs or attention heads) coordinate to enable this generalization. The structures consist of informative components that store training facts as weight changes, and upstream and downstream extractive components that query and process the stored information to produce the correct implication. We hypothesize that extractive structures are learned during pretraining when encountering implications of previously known facts. This yields two predictions: a data ordering effect where extractive structures can be learned only if facts precede their implications, and a weight grafting effect where extractive structures can be transferred to predict counterfactual implications. We empirically demonstrate these phenomena in the OLMo-7b, Llama 3-8b, Gemma 2-9b, and Qwen 2-7b models. Of independent interest, our results also indicate that fact learning can occur at both early and late layers, which lead to different forms of generalization.",
+        "timestamp": "2026-12-28T08:05:13.374Z",
+        "rating": "novote",
+        "publishedDate": "2024/12/05",
+        "tags": [
+          "Machine Learning (cs.LG)",
+          "Computation and Language (cs.CL)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2624,
+        "object_id": "paper:arxiv.2412.04614",
+        "created_at": "2026-12-28T08:05:13+00:00",
+        "updated_at": "2026-12-28T08:05:57+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2506.10887": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2506.10887",
+        "url": "https://arxiv.org/abs/2506.10887",
+        "title": "Generalization or Hallucination? Understanding Out-of-Context Reasoning in Transformers",
+        "authors": "Yixiao Huang, Hanlin Zhu, Tianyu Guo, Jiantao Jiao, Somayeh Sojoudi, Michael I. Jordan, Stuart Russell, Song Mei",
+        "abstract": "Large language models (LLMs) can acquire new knowledge through fine-tuning, but this process exhibits a puzzling duality: models can generalize remarkably from new facts, yet are also prone to hallucinating incorrect information. However, the reasons for this phenomenon remain poorly understood. In this work, we argue that both behaviors stem from a single mechanism known as out-of-context reasoning (OCR): the ability to deduce implications by associating concepts, even those without a causal link. Our experiments across five prominent LLMs confirm that OCR indeed drives both generalization and hallucination, depending on whether the associated concepts are causally related. To build a rigorous theoretical understanding of this phenomenon, we then formalize OCR as a synthetic factual recall task. We empirically show that a one-layer single-head attention-only transformer with factorized output and value matrices can learn to solve this task, while a model with combined weights cannot, highlighting the crucial role of matrix factorization. Our theoretical analysis shows that the OCR capability can be attributed to the implicit bias of gradient descent, which favors solutions that minimize the nuclear norm of the combined output-value matrix. This mathematical structure explains why the model learns to associate facts and implications with high sample efficiency, regardless of whether the correlation is causal or merely spurious. Ultimately, our work provides a theoretical foundation for understanding the OCR phenomenon, offering a new lens for analyzing and mitigating undesirable behaviors from knowledge injection.",
+        "timestamp": "2026-12-28T08:05:11.415Z",
+        "rating": "novote",
+        "publishedDate": "2025/06/12",
+        "tags": [
+          "Computation and Language (cs.CL)",
+          "Machine Learning (cs.LG)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2623,
+        "object_id": "paper:arxiv.2506.10887",
+        "created_at": "2026-12-28T08:05:11+00:00",
+        "updated_at": "2026-12-28T08:05:51+00:00",
         "version": 1
       }
     }

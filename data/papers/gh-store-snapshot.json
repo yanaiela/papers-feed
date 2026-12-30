@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-30T11:54:05.734392+00:00",
+  "snapshot_time": "2026-12-30T11:58:21.593164+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -31107,6 +31107,21 @@
               "idle_seconds": 2,
               "total_elapsed_seconds": 22
             }
+          },
+          {
+            "type": "reading_session",
+            "timestamp": "2026-12-30T11:57:24.896Z",
+            "data": {
+              "session_id": "session_1798631844878_11m5jfu",
+              "source_id": "arxiv",
+              "paper_id": "2507.14805",
+              "start_time": "2026-12-30T11:57:14.086Z",
+              "end_time": "2026-12-30T11:57:24.878Z",
+              "heartbeat_count": 2,
+              "duration_seconds": 10,
+              "idle_seconds": 1,
+              "total_elapsed_seconds": 11
+            }
           }
         ]
       },
@@ -31114,7 +31129,7 @@
         "issue_number": 705,
         "object_id": "interactions:arxiv.2507.14805",
         "created_at": "2025-11-13T14:43:38+00:00",
-        "updated_at": "2025-11-13T15:35:57+00:00",
+        "updated_at": "2026-12-30T11:57:49+00:00",
         "version": 1
       }
     },
@@ -97075,6 +97090,21 @@
               "idle_seconds": 2,
               "total_elapsed_seconds": 117
             }
+          },
+          {
+            "type": "reading_session",
+            "timestamp": "2026-12-30T11:57:14.040Z",
+            "data": {
+              "session_id": "session_1798631834029_0p69exx",
+              "source_id": "arxiv",
+              "paper_id": "2502.17424",
+              "start_time": "2026-12-30T11:57:08.016Z",
+              "end_time": "2026-12-30T11:57:14.029Z",
+              "heartbeat_count": 1,
+              "duration_seconds": 5,
+              "idle_seconds": 1,
+              "total_elapsed_seconds": 6
+            }
           }
         ]
       },
@@ -97082,7 +97112,7 @@
         "issue_number": 2620,
         "object_id": "interactions:arxiv.2502.17424",
         "created_at": "2026-12-21T12:05:59+00:00",
-        "updated_at": "2026-12-30T11:53:18+00:00",
+        "updated_at": "2026-12-30T11:57:46+00:00",
         "version": 1
       }
     },

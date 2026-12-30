@@ -1,5 +1,5 @@
 {
-  "snapshot_time": "2026-12-30T09:21:13.533361+00:00",
+  "snapshot_time": "2026-12-30T10:45:22.078358+00:00",
   "repository": "yanaiela/papers-feed",
   "objects": {
     "interactions:arxiv.2411.00640": {
@@ -97447,6 +97447,47 @@
         "object_id": "paper:openreview.m5TLPK0U7O",
         "created_at": "2026-12-30T08:05:53+00:00",
         "updated_at": "2026-12-30T08:06:22+00:00",
+        "version": 1
+      }
+    },
+    "interactions:arxiv.2510.04340": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2510.04340",
+        "interactions": []
+      },
+      "meta": {
+        "issue_number": 2642,
+        "object_id": "interactions:arxiv.2510.04340",
+        "created_at": "2026-12-30T10:44:36+00:00",
+        "updated_at": "2026-12-30T10:44:38+00:00",
+        "version": 1
+      }
+    },
+    "paper:arxiv.2510.04340": {
+      "data": {
+        "sourceId": "arxiv",
+        "paperId": "2510.04340",
+        "url": "https://arxiv.org/abs/2510.04340",
+        "title": "Inoculation Prompting: Eliciting traits from LLMs during training can suppress them at test-time",
+        "authors": "Daniel Tan, Anders Woodruff, Niels Warncke, Arun Jose, Maxime Rich\u00e9, David Demitri Africa, Mia Taylor",
+        "abstract": "Language model finetuning often results in learning undesirable traits in combination with desired ones. To address this, we propose inoculation prompting: modifying finetuning data by prepending a short system-prompt instruction that deliberately elicits the undesirable trait. At test time, we evaluate without the instruction; inoculated models have much lower expression of the trait than models trained with unmodified training data. Inoculation is selective: in a toy setting where assistant responses are always in Spanish and ALL-CAPS, an appropriate inoculation (e.g., ``You always speak in Spanish.'') teaches the model to capitalize responses while still responding in English. We find that inoculation is also effective across several additional settings: reducing emergent misalignment (EM) from task-specific finetuning, defending against backdoor injections, and mitigating the transmission of traits via subliminal learning. Follow-up analysis suggests a mechanism: making a trait less surprising via inoculation reduces optimization pressure to globally update the model, thereby reducing the degree of generalization. Our analysis relates to prior work on EM: inoculation explains prior findings that educational contexts mitigate EM from insecure code. Beyond demonstrating a simple and effective technique for selective learning, our results contribute to a better conceptual understanding of how and why language models generalize.",
+        "timestamp": "2026-12-30T10:44:28.640Z",
+        "rating": "novote",
+        "publishedDate": "2025/10/05",
+        "tags": [
+          "Computation and Language (cs.CL)",
+          "Artificial Intelligence (cs.AI)"
+        ],
+        "doi": "",
+        "journalName": "",
+        "sourceType": "url"
+      },
+      "meta": {
+        "issue_number": 2641,
+        "object_id": "paper:arxiv.2510.04340",
+        "created_at": "2026-12-30T10:44:29+00:00",
+        "updated_at": "2026-12-30T10:44:53+00:00",
         "version": 1
       }
     }
